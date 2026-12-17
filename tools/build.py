@@ -222,7 +222,9 @@ page = f'''<!doctype html>
   <meta property="og:type" content="website">
   <meta property="og:title" content="{e(p["first"])} {e(p["last"])} — Motion portfolio">
   <meta property="og:description" content="Game trailers, product films, character animation, 3D loops and brand idents.">
-  <meta property="og:image" content="assets/img/og.jpg">
+  <meta property="og:url" content="https://sunshaseb.github.io/motion/">
+  <meta property="og:image" content="https://sunshaseb.github.io/motion/assets/img/og.jpg">
+  <link rel="canonical" href="https://sunshaseb.github.io/motion/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/img/logo-s.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
