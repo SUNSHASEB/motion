@@ -1,0 +1,129 @@
+{
+  "_readme": "Edit this file, then run: python3 tools/build.py  (rewrites index.html). Clip ids refer to assets/video/<id>.mp4 + .webp. Ratios: 16x9, 1x1, 4x5, 9x16.",
+  "person": {
+    "first": "Sunil",
+    "last": "Sebastian",
+    "role_a": "Motion & Brand",
+    "role_b": "Art Director",
+    "availability": "Available for full-time / remote and new projects.",
+    "authorization": "US work authorization: Employment Authorization Card (EAD)."
+  },
+  "links": {
+    "reel": "https://www.youtube.com/watch?v=vb3hHjLEEns",
+    "linkedin": "https://www.linkedin.com/in/sunil-sebastian-a7a59797/",
+    "behance": "https://www.behance.net/sunshaseb",
+    "instagram": "https://www.instagram.com/sunilsebastian",
+    "full_portfolio": "https://sunshaseb.github.io/"
+  },
+  "hello": {
+    "intro": "Motion and brand art director. I make brands move — game trailers, product films, character animation and 3D loops — and design the systems they move in.",
+    "points": [
+      "Motion is how a brand speaks now. Logos turn, packs pour, characters talk back.",
+      "I design the system first, then make it move — so every frame still looks like the brand.",
+      "Nearly two decades across advertising, games, product and culture; ten years running my own studio practice."
+    ],
+    "marquee": "Game trailers · Product films · Character animation · 3D loops · Brand idents · Kinetic type"
+  },
+  "reel": {
+    "length": "1:04",
+    "year": "2026",
+    "mix": "2D · 3D · Live action",
+    "chapters": [
+      {"t": "0:08", "title": "Idents & game trailers", "line": "Brand stings and battle-royale cuts."},
+      {"t": "0:14", "title": "Web3 & 3D characters", "line": "Wallets, passes and fighters."},
+      {"t": "0:23", "title": "3D fight scene", "line": "Pow. Slam. Repeat."},
+      {"t": "0:33", "title": "Product films", "line": "Hero shots for haircare and gadgets."},
+      {"t": "0:42", "title": "Character animation", "line": "A polar bear with a lot to say."},
+      {"t": "0:47", "title": "Street & live action", "line": "Graffiti, glitch and a warehouse brawl."}
+    ]
+  },
+  "projects": [
+    {
+      "id": "brawlers", "client": "Brawl3rs", "title": "Game trailers & idents",
+      "blurb": "Trailer cuts, title stings and character idents for a 3D fighting game: neon arenas, low-poly brawlers and plenty of impact frames.",
+      "tags": ["Games", "3D", "Trailers"],
+      "hero": "brawlers-turbo",
+      "clips": [["brawlers-neiro", "16x9"], ["brawlers-b3", "1x1"], ["brawlers-pepe", "16x9"]]
+    },
+    {
+      "id": "bearfruits", "client": "Bear Fruits", "title": "Launch film & character animation",
+      "blurb": "A polar-bear mascot with a lot to say: the launch film, social loops and bilingual English/Arabic stories for a fruity hair-mask range.",
+      "tags": ["Character", "2D", "Social"],
+      "hero": "bearfruits-launch",
+      "clips": [["bearfruits-hearts", "1x1"], ["bearfruits-wave", "1x1"], ["bearfruits-avocado", "1x1"], ["bearfruits-story", "9x16"]]
+    },
+    {
+      "id": "namma", "client": "Namma Farm", "title": "Brand film",
+      "blurb": "Launch film for a farm brand whose identity is drawn from kolam floor art, carried from the website to the packaging and pattern system.",
+      "tags": ["Brand", "Identity", "Launch"],
+      "hero": "namma-film",
+      "clips": [["namma-case", "4x5"], ["namma-culture", "16x9"]]
+    },
+    {
+      "id": "fof", "client": "Make Haven", "title": "Foundations of Fabrication",
+      "blurb": "Logo intro and program film for a 16-week hands-on fabrication course: a modular icon kit builds the logo, then cuts to the workshop. Design it. Shape it. Show it.",
+      "tags": ["Identity", "Kinetic type"],
+      "hero": "fof-program",
+      "clips": [["fof-logo", "16x9"], ["fof-type", "1x1"]]
+    },
+    {
+      "id": "esports", "client": "Estaz · Codashop · PUBG Mobile", "title": "Esports & gaming promos",
+      "blurb": "Tournament trailers, top-up promos and broadcast graphics for MENA gaming audiences, in Arabic and English.",
+      "tags": ["Esports", "Broadcast", "Arabic"],
+      "hero": "esports-estaz",
+      "clips": [["esports-codashop", "16x9"], ["esports-coda-story", "9x16"], ["esports-mvp", "16x9"]]
+    },
+    {
+      "id": "web3", "client": "Wallet Wars · $REAL · BZR", "title": "Web3 brand motion",
+      "blurb": "Graffiti-and-glitch idents, token spins and pass reveals for crypto and gaming brands: part street, part sci-fi.",
+      "tags": ["3D", "Glitch", "Web3"],
+      "hero": "web3-real",
+      "clips": [["web3-wallet", "16x9"], ["web3-brick", "16x9"], ["web3-sticker", "1x1"], ["web3-token", "16x9"]]
+    },
+    {
+      "id": "product", "client": "NRJ · Downy · Head & Shoulders · Baskin-Robbins · Twistails", "title": "Product films",
+      "blurb": "Hero product shots and launch cuts: ice, liquid and packshots built to stop the scroll.",
+      "tags": ["Product", "3D", "CGI"],
+      "hero": "product-nrj",
+      "clips": [["product-downy", "16x9"], ["product-hs", "16x9"], ["product-br", "16x9"], ["product-twistails", "16x9"]]
+    },
+    {
+      "id": "idents", "client": "Squizify · Quantum · ORO · Given · Get Lost · Imagineers", "title": "Brand idents & launch films",
+      "blurb": "Logo animations and launch films for SaaS, lifestyle and media brands.",
+      "tags": ["Idents", "Logo animation"],
+      "hero": "idents-squizify",
+      "clips": [["idents-quantum", "16x9"], ["idents-oro", "16x9"], ["idents-given", "16x9"], ["idents-getlost", "16x9"]]
+    }
+  ],
+  "lab": [
+    {"id": "lab-camera", "title": "Surveillance", "kind": "3D loop", "ratio": "1x1"},
+    {"id": "lab-cat", "title": "Dialer.LoveX", "kind": "Kinetic type", "ratio": "1x1"},
+    {"id": "lab-agent-phoenix", "title": "Agent select — Phoenix", "kind": "Game UI study", "ratio": "16x9"},
+    {"id": "lab-spinner", "title": "Spinners", "kind": "3D loop", "ratio": "1x1"},
+    {"id": "lab-pringles-kling", "title": "Pringles (spec)", "kind": "AI-assisted · Kling", "ratio": "16x9"},
+    {"id": "lab-health-ui", "title": "AI health agent", "kind": "UI motion", "ratio": "9x16"},
+    {"id": "lab-ladder", "title": "Steps", "kind": "3D loop", "ratio": "1x1"},
+    {"id": "lab-portrait", "title": "Self-portrait, animated", "kind": "AI-assisted · Seedance", "ratio": "16x9"},
+    {"id": "lab-cube", "title": "Cube head", "kind": "3D compositing", "ratio": "1x1"},
+    {"id": "lab-agent-brimstone", "title": "Agent select — Brimstone", "kind": "Game UI study", "ratio": "16x9"},
+    {"id": "lab-toast", "title": "Toasted", "kind": "3D loop", "ratio": "1x1"},
+    {"id": "lab-vivlo", "title": "Vivlo", "kind": "AI-assisted character", "ratio": "1x1"},
+    {"id": "lab-pringles-sora", "title": "Pringles (spec)", "kind": "AI-assisted · Sora 2", "ratio": "16x9"},
+    {"id": "lab-blocks", "title": "Left align", "kind": "3D loop", "ratio": "1x1"},
+    {"id": "lab-icons", "title": "Icon set", "kind": "UI motion", "ratio": "4x3"},
+    {"id": "lab-triennale", "title": "Sound of Triennale 2025", "kind": "Edit · Editor", "ratio": "16x9"}
+  ],
+  "work": [
+    {"title": "Brand Design", "cover": "namma-film", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?node-id=331-8458&viewport=43%2C214%2C0.04&t=SzRfsXfCs9PcJYxl-1&scaling=min-zoom&content-scaling=fixed&page-id=331%3A8417"},
+    {"title": "Product Design", "cover": "lab-health-ui", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?page-id=424%3A15818&node-id=424-27070&viewport=336%2C401%2C0.25&t=uzJesASE8hulqra1-1&scaling=min-zoom&content-scaling=fixed"},
+    {"title": "Games UI / Brand", "cover": "lab-agent-phoenix", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?node-id=876-9055&p=f&viewport=175%2C246%2C0.21&t=LJxoTFZZfmixpu5P-1&scaling=min-zoom&content-scaling=fixed&page-id=876%3A5075"},
+    {"title": "Experiential", "cover": "work-netflix", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?page-id=127%3A11520&node-id=414-14986&viewport=-195%2C300%2C0.14&t=WP7MnMMR1KEXhWYv-1&scaling=min-zoom&content-scaling=fixed"},
+    {"title": "Side Quests", "cover": "lab-portrait", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?node-id=1175-41509&viewport=60%2C190%2C0.63&t=GR6FffjvVdGlNfLl-1&scaling=min-zoom&content-scaling=fixed&page-id=424%3A29980"},
+    {"title": "Campaigns", "cover": "bearfruits-launch", "href": "https://www.figma.com/proto/iKaHc44sJkarE6gusLwHD2/INTRO-DECK?node-id=1811-4665&viewport=-657%2C509%2C0.29&t=QY6KDbeADMohfUVw-1&scaling=min-zoom&content-scaling=fixed&page-id=1811%3A4664"}
+  ],
+  "clients": ["Grey Goose", "Bacardí", "Martini", "Coca-Cola", "Baskin-Robbins", "Emaar", "P&G", "Telenor", "PUBG Mobile", "RELX", "Head & Shoulders", "Dewar's", "Dettol", "Codashop", "Breezer", "IQOS", "Sprite", "Bombay Sapphire", "Pampers", "Dunkin'"],
+  "about": [
+    "I've spent nearly two decades designing for brands that operate at scale — across advertising, marketing, games, product, and beyond. For the past 10 years, I've done this independently, running a freelance consultancy that covers everything from brand guidelines and campaign design to pitch presentations and end-to-end design systems.",
+    "What I bring isn't just design experience — it's the perspective of someone who has built and run a creative business, managed client relationships directly, and delivered results across industries, time zones, and disciplines."
+  ]
+}

@@ -1,0 +1,58 @@
+/* ==========================================================================
+   V4 — MOTION PORTFOLIO TOKENS
+   Palette is Sunil's own (from V3). Structure is inspired by Raw Materials:
+   cream paper, ink lines, one colour per section, big grotesk type.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Kirgina";
+  src: url("../assets/fonts/Kirgina-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Ground ---- */
+  --paper: #efe9e2;
+  --paper-deep: #e3dbd1;
+  --ink: #111111;
+  --muted: #6b645d;
+  --accent: #c71200;          /* V3 page red, used for accent words on paper */
+
+  /* ---- One colour per section (rail tab + "entering" bar + title card) ---- */
+  --c-index: #ffffff;    --on-index: #111111;
+  --c-hello: #c71200;    --on-hello: #ffffff;
+  --c-reel: #1e4dd5;     --on-reel: #ffffff;
+  --c-motion: #111111;   --on-motion: #ffffff;
+  --c-lab: #f6cb00;      --on-lab: #111111;
+  --c-design: #ffa800;   --on-design: #111111;
+  --c-about: #17aa04;    --on-about: #ffffff;
+  --c-contact: #2979ff;  --on-contact: #ffffff;
+
+  /* ---- Type ---- */
+  --sans: "Urbanist", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --display: "Kirgina", "Anton", Impact, sans-serif;   /* accent only: hero + contact */
+  --t-mega: clamp(96px, 16vw, 290px);     /* section words: Hello, Reel… */
+  --t-xl: clamp(56px, 9vw, 168px);        /* I'm / Sunil / Sebastian */
+  --t-l: clamp(32px, 3.8vw, 64px);        /* project titles, row heads */
+  --t-m: clamp(20px, 1.9vw, 30px);        /* leads, facts */
+  --t-body: clamp(16px, 1.2vw, 19px);
+  --t-small: 13px;
+  --track-tight: -0.045em;
+
+  /* ---- Shape + space ---- */
+  --r-xl: 28px;
+  --r-l: 20px;
+  --r-m: 14px;
+  --gap: 16px;
+  --pad: clamp(20px, 3vw, 44px);
+  --rail-w: 172px;
+  --bar-h: 44px;
+  --stick-top: calc(var(--gap) + var(--bar-h) + 12px);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-tab: 700ms;
+}
