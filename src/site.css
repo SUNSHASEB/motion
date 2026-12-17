@@ -294,10 +294,10 @@ h1, h2, h3, p, ol, ul, dl, dd, figure { margin: 0; }
     flex-direction: row; gap: 6px; padding: 6px; border-radius: 20px;
     background: rgba(239, 233, 226, .9); backdrop-filter: blur(10px); border: 1px solid var(--ink);
   }
-  .tab { min-height: 0; min-width: 34px; padding: 6px 8px; border-radius: 12px; font-size: 12px; }
+  .tab { min-height: 0; min-width: 0; padding: 6px 8px; border-radius: 12px; font-size: 12px; }
   .tab:hover { translate: none; }
-  .tab-name { white-space: nowrap; opacity: 0; transition: opacity 300ms; }
-  .tab.is-active .tab-name { opacity: 1; }
+  .tab-name { white-space: nowrap; }
+  .tab:not(.is-active) .tab-name { display: none; }  /* hidden names must not reserve width (dock overflowed on narrow phones) */
   .tab.is-active { flex-grow: 5; }
   .tab-index.is-active .tab-logo { width: 26px; }
   .main { margin-left: 0; padding: 10px 10px 84px; gap: 10px; }
