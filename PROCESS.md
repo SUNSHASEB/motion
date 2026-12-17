@@ -20,4 +20,6 @@ Decisions made with Sunil: separate repo · look closer to Raw Materials (cream,
 
 Left out on purpose: a political-figure puzzle clip (risky for applications), the LNY Sage stills (barely move), Herbal Essences (role unclear).
 
-Bugs found in review and fixed: reel bleeding through the cream around the hero letters (now a white screen layer plus a cream multiply layer); rail tabs frozen off-screen when ScrollTrigger.refresh ran during their intro (now refresh first, then intro, with clearProps); black posters from fade-in first frames (posters now 40% into each clip).
+Bugs found in review and fixed: reel bleeding through the cream around the hero letters (now a white screen layer plus a cream multiply layer); rail tabs frozen off-screen when ScrollTrigger.refresh ran during their intro (now refresh first, then intro, with clearProps); black posters from fade-in first frames (posters now 40% into each clip). Found after going live: the phone dock overflowed at 360–382px because hidden tab names still reserved width (now removed from layout when inactive).
+
+Published: github.com/SUNSHASEB/motion → https://sunshaseb.github.io/motion/ (commits use the GitHub noreply address).
